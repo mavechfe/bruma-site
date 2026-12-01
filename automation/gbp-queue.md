@@ -184,6 +184,10 @@ Em dias de chuva, o casaco ou o guarda-chuva pousam no sofá só por um instante
 
 Com as festas de fim de ano a aproximarem-se, a casa costuma receber mais visitas do que o habitual nas próximas semanas. Uma passagem com o aspirador tira o que está à vista, mas o pó e a sujidade acumulados nas fibras do sofá e do tapete ficam para trás. Antes dos convívios de dezembro, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás, também nos tapetes. Reunimos os cuidados a ter aqui: https://brumaservicos.pt/limpeza-de-tapetes/
 
+## 2026-12-01-1 | estado: fila
+
+Dezembro chegou e trouxe as velas de Natal para a sala, mas uma gota de cera caída no sofá costuma assustar mais do que devia. Esfregar a cera ainda mole só a espalha mais no tecido, o correto é esperar que endureça por completo e depois retirar aos poucos com as unhas ou um cartão, sem puxar as fibras. Para o que ainda fica depois desse primeiro socorro, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Mais em https://brumaservicos.pt
+
 ## 2026-11-26-1 | estado: publicado
 
 Nestas noites mais frias, o chocolate quente ou o leite acabam quase sempre por perto do sofá, e um deslize chega para deixar marca. A gordura do leite ou do cacau agarra-se ao tecido e, se secar, fica mais difícil de sair. Um pano com água fria nos primeiros minutos ajuda a não deixar fixar a nódoa. Para o que já ficou infiltrado nas fibras, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Mais em https://brumaservicos.pt
