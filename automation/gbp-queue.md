@@ -192,6 +192,6 @@ Dezembro chegou e trouxe as velas de Natal para a sala, mas uma gota de cera ca�
 
 Nestas noites mais frias, o chocolate quente ou o leite acabam quase sempre por perto do sofá, e um deslize chega para deixar marca. A gordura do leite ou do cacau agarra-se ao tecido e, se secar, fica mais difícil de sair. Um pano com água fria nos primeiros minutos ajuda a não deixar fixar a nódoa. Para o que já ficou infiltrado nas fibras, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Mais em https://brumaservicos.pt
 
-## 2026-12-03-1 | estado: fila
+## 2026-12-03-1 | estado: publicado
 
 A árvore de Natal já está montada em casa? As agulhas do pinheiro caem ao longo de semanas e prendem-se no pelo do tapete, onde um aspirador normal não chega a toda a resina que se solta com elas. Aspirar com frequência ajuda a tirar o que está à superfície. Para o que já se infiltrou nas fibras, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Reunimos os cuidados a ter com tapetes e alcatifas aqui: https://brumaservicos.pt/limpeza-de-tapetes/
