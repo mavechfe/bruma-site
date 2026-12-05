@@ -196,6 +196,6 @@ Nestas noites mais frias, o chocolate quente ou o leite acabam quase sempre por 
 
 A árvore de Natal já está montada em casa? As agulhas do pinheiro caem ao longo de semanas e prendem-se no pelo do tapete, onde um aspirador normal não chega a toda a resina que se solta com elas. Aspirar com frequência ajuda a tirar o que está à superfície. Para o que já se infiltrou nas fibras, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Reunimos os cuidados a ter com tapetes e alcatifas aqui: https://brumaservicos.pt/limpeza-de-tapetes/
 
-## 2026-12-05-1 | estado: fila
+## 2026-12-05-1 | estado: publicado
 
 Depois de uma limpeza a extração, o sofá ou o tapete precisam de secar por completo antes de voltar a ser usados. Deixamos uma janela aberta ou uma ventoinha a apontar para o estofo, isso ajuda a secar mais rápido e evita o cheiro a húmido. Sentar-se ou pisar antes de secar só empurra a humidade de volta para dentro das fibras. Nestes dias de inverno, com menos sol e mais frio em casa, a secagem costuma demorar mais um pouco, vale a pena contar com isso ao marcar a limpeza. Mais em https://brumaservicos.pt
