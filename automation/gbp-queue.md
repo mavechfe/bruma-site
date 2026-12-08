@@ -200,6 +200,6 @@ A árvore de Natal já está montada em casa? As agulhas do pinheiro caem ao lon
 
 Depois de uma limpeza a extração, o sofá ou o tapete precisam de secar por completo antes de voltar a ser usados. Deixamos uma janela aberta ou uma ventoinha a apontar para o estofo, isso ajuda a secar mais rápido e evita o cheiro a húmido. Sentar-se ou pisar antes de secar só empurra a humidade de volta para dentro das fibras. Nestes dias de inverno, com menos sol e mais frio em casa, a secagem costuma demorar mais um pouco, vale a pena contar com isso ao marcar a limpeza. Mais em https://brumaservicos.pt
 
-## 2026-12-08-1 | estado: fila
+## 2026-12-08-1 | estado: publicado
 
 Já começou a embrulhar as prendas de Natal? O papel de embrulho com purpurina costuma deixar resíduos finos colados ao tapete e ao sofá, que um aspirador normal não apanha todos. Aspirar logo depois de embrulhar já ajuda a não deixar espalhar mais. Para o que ficar mesmo infiltrado nas fibras, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Mais em https://brumaservicos.pt
