@@ -204,6 +204,6 @@ Depois de uma limpeza a extração, o sofá ou o tapete precisam de secar por co
 
 Já começou a embrulhar as prendas de Natal? O papel de embrulho com purpurina costuma deixar resíduos finos colados ao tapete e ao sofá, que um aspirador normal não apanha todos. Aspirar logo depois de embrulhar já ajuda a não deixar espalhar mais. Para o que ficar mesmo infiltrado nas fibras, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Mais em https://brumaservicos.pt
 
-## 2026-12-10-1 | estado: fila
+## 2026-12-10-1 | estado: publicado
 
 As ceias de Natal e o jantar de fim de ano aproximam-se e o sofá vai receber mais gente sentada do que em qualquer outra altura do ano. Entre o vinho, a gordura dos petiscos e as sobremesas, uma nódoa nova é quase garantida nesta época. Esfregar não resolve, só empurra a sujidade mais para dentro do tecido. A limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás, mancha incluída. Reunimos o guia completo, mancha a mancha, aqui: https://brumaservicos.pt/blog/nodoas-guia-mancha-a-mancha/
