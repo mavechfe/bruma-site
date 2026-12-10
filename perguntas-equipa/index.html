@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Bruma · Perguntas sobre limpeza de estofos</title>
+<style>
+:root{
+  --teal:#0D9488; --teal-esc:#0B6E66; --menta:#5EC5B8;
+  --ardosia:#12333A; --nevoa:#D9E7E5; --nevoa-clara:#F1F7F6;
+  --papel:#FBFCFC; --texto:#1D2B2E; --suave:#54686E; --linha:#D5E0DE;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--texto);font-family:"Nunito",system-ui,"Segoe UI",Roboto,sans-serif;font-size:18px;line-height:1.5}
+.wrap{max-width:720px;margin:0 auto;padding:0 18px}
+header{background:var(--ardosia);color:#fff;padding:32px 0 28px}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--menta)}
+h1{font-weight:900;text-transform:uppercase;font-size:clamp(25px,6vw,36px);line-height:1.1;margin:8px 0 12px;text-wrap:balance}
+header p{margin:0;color:#C4DAD7;max-width:56ch}
+main{padding:24px 0 40px;display:flex;flex-direction:column;gap:22px}
+fieldset.sec{border:1px solid var(--linha);border-radius:14px;background:#fff;margin:0;padding:20px 18px;display:flex;flex-direction:column;gap:22px;min-width:0}
+fieldset.sec>legend{float:left;width:100%;padding:0;font-weight:900;text-transform:uppercase;font-size:20px;line-height:1.2;color:var(--ardosia);display:flex;gap:12px;align-items:center}
+fieldset.sec>legend+*{clear:both}
+.num{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--teal-esc);color:#fff;font-size:17px}
+.q{display:flex;flex-direction:column;gap:8px;border:0;margin:0;padding:0;min-width:0}
+.q>label.t,.q>legend{font-weight:800;color:var(--ardosia);padding:0}
+.q>legend{margin-bottom:8px}
+.ajuda{font-size:15px;color:var(--suave);margin:0}
+input[type=text],input[type=tel],textarea,select{width:100%;font:inherit;color:inherit;background:#fff;border:2px solid var(--linha);border-radius:10px;padding:12px 12px;min-height:50px}
+textarea{min-height:96px;resize:vertical}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--menta);outline-offset:2px;border-color:var(--teal)}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ops.uma{grid-template-columns:1fr}
+.op{display:flex;gap:10px;align-items:center;border:2px solid var(--linha);border-radius:10px;padding:10px 12px;min-height:50px;cursor:pointer;background:#fff}
+.op input{flex:none;width:22px;height:22px;accent-color:var(--teal-esc);margin:0}
+.op:has(input:checked){border-color:var(--teal);background:var(--nevoa-clara);font-weight:700}
+.tempos{display:flex;flex-direction:column;gap:8px}
+.tempos .lin{display:grid;grid-template-columns:1fr 170px;gap:10px;align-items:center}
+.tempos select{min-height:46px;padding:8px 10px}
+.fim{background:var(--nevoa-clara);border-left:6px solid var(--teal);border-radius:12px;padding:20px 18px;display:flex;flex-direction:column;gap:12px}
+.fim h2{margin:0;font-weight:900;text-transform:uppercase;font-size:20px;color:var(--ardosia)}
+.fim p{margin:0}
+.botoes{display:flex;flex-direction:column;gap:10px}
+button{font:inherit;font-weight:900;border-radius:12px;padding:14px 18px;min-height:54px;cursor:pointer;border:2px solid var(--teal-esc);background:#fff;color:var(--teal-esc)}
+button.principal{background:var(--teal-esc);color:#fff}
+button:hover{filter:brightness(.96)}
+#estado{font-weight:800;color:var(--teal-esc);min-height:1.5em}
+#texto{display:none;min-height:220px;font-size:15px}
+footer{padding:0 0 40px;font-size:14px;color:var(--suave)}
+@media (max-width:520px){
+  .ops{grid-template-columns:1fr}
+  .tempos .lin{grid-template-columns:1fr 140px}
+}
+@media print{
+  body{font-size:12pt;background:#fff}
+  header{background:#fff;color:#000;padding:0 0 8pt}
+  header p,.kicker{color:#000}
+  .fim,.botoes,#estado{display:none}
+  fieldset.sec{break-inside:auto;border:0;padding:8pt 0}
+  .q{break-inside:avoid}
+  .op{border-width:1px;min-height:0;padding:4pt 6pt}
+  input[type=text],input[type=tel],textarea,select{border-width:1px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">Bruma · Viseu</div>
+    <h1>A sua experiência em limpeza de estofos</h1>
+    <p>Demora cerca de 10 minutos. Não há respostas certas nem erradas: quero saber como fazia na prática. Se não souber ou não quiser responder a alguma, deixe em branco.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <form id="f" novalidate></form>
+
+  <div class="fim">
+    <h2>Enviar as respostas</h2>
+    <p>Escolha WhatsApp ou e-mail. Abre com as respostas já escritas, depois é só enviar.</p>
+    <div class="botoes">
+      <button type="button" class="principal" id="bWa">Enviar por WhatsApp</button>
+      <button type="button" id="bMail">Enviar por e-mail</button>
+      <button type="button" id="bCopiar">Copiar as respostas</button>
+      <button type="button" id="bImprimir">Imprimir para preencher à mão</button>
+    </div>
+    <div id="estado" role="status" aria-live="polite"></div>
+    <textarea id="texto" readonly aria-label="Respostas em texto"></textarea>
+  </div>
+</main>
+
+<footer><div class="wrap">As respostas ficam só neste telemóvel ou computador até as enviar. Servem apenas para combinarmos como trabalhar.</div></footer>
+
+<script>
+// Número de WhatsApp da Bruma (o mesmo do site). Deixar vazio para escolher o contacto à mão.
+const WHATSAPP = "351914502987";
+const EMAIL = "geral.brumaservicos@gmail.com";
+
+const TEMPOS = ["", "Menos de 20 min", "20 a 30 min", "30 a 45 min", "45 min a 1 h", "1 h a 1 h 30", "1 h 30 a 2 h", "Mais de 2 h", "Nunca fiz"];
+
+const SECCOES = [
+  { titulo: "Sobre si", perguntas: [
+    { id: "nome", t: "Nome", tipo: "texto" },
+    { id: "tlm", t: "Telemóvel", tipo: "tel" },
+    { id: "zona", t: "Em que zona mora?", tipo: "texto", ajuda: "Freguesia ou localidade." },
+    { id: "carro", t: "Tem carta e carro próprio?", tipo: "uma", ops: ["Sim, carta e carro", "Tenho carta, mas não tenho carro", "Não tenho carta"] },
+    { id: "dias", t: "Em que dias costuma ter disponibilidade?", tipo: "varias", ops: ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"] },
+    { id: "periodo", t: "Em que altura do dia?", tipo: "varias", ops: ["Manhã", "Tarde", "Fim da tarde, depois das 18 h"] },
+    { id: "aviso", t: "Com quanto tempo de antecedência precisa de ser avisada?", tipo: "uma", ops: ["No próprio dia", "De véspera", "2 a 3 dias antes", "Uma semana antes"] }
+  ]},
+  { titulo: "A sua experiência", perguntas: [
+    { id: "anos", t: "Durante quanto tempo fez limpeza de estofos?", tipo: "uma", ops: ["Menos de 6 meses", "6 meses a 1 ano", "1 a 3 anos", "Mais de 3 anos"] },
+    { id: "ultima", t: "Quando foi a última vez que fez?", tipo: "uma", ops: ["Ainda faço", "Há menos de 1 ano", "Há 1 a 3 anos", "Há mais de 3 anos"] },
+    { id: "pecas", t: "O que já limpou?", tipo: "varias", ajuda: "Assinale tudo o que já fez.", ops: ["Sofá de tecido", "Sofá de pele ou napa", "Chaise longue ou sofá de canto", "Cadeirão ou poltrona", "Cadeiras de jantar", "Colchão", "Tapete", "Alcatifa", "Interior de carro", "Cortinados"] },
+    { id: "ritmo", t: "Quantas limpezas de estofos fazia numa semana normal?", tipo: "uma", ops: ["1 ou 2", "3 a 5", "6 a 10", "Mais de 10"] },
+    { id: "equipa", t: "Trabalhava sozinha ou acompanhada?", tipo: "uma", ops: ["Sozinha", "Com outra pessoa", "Dependia do trabalho"] },
+    { id: "local", t: "Onde eram feitos os trabalhos?", tipo: "varias", ops: ["Em casa dos clientes", "Em empresas, hotéis ou alojamentos", "Nas instalações da empresa"] },
+    { id: "propria", t: "Hoje faz limpezas de estofos por conta própria?", tipo: "uma", ops: ["Sim, com regularidade", "De vez em quando", "Não"] }
+  ]},
+  { titulo: "Máquinas e materiais", perguntas: [
+    { id: "maquina", t: "Que máquinas usava?", tipo: "varias", ops: ["Máquina de injeção e extração (lava e aspira)", "Máquina a vapor", "Aspirador normal", "Escova rotativa ou elétrica", "Só à mão, com escova e panos"] },
+    { id: "marca", t: "Lembra-se da marca ou do modelo da máquina?", tipo: "texto" },
+    { id: "puzzi", t: "Conhece a Kärcher Puzzi 10/1?", tipo: "uma", ops: ["Sim, já trabalhei com ela", "Já vi, mas nunca usei", "Não conheço"] },
+    { id: "produtos", t: "Que produtos usava?", tipo: "varias", ops: ["Detergente em pastilha", "Detergente em pó", "Detergente líquido", "Tira-nódoas", "Produto para cheiros (urina, tabaco, animais)", "Produto para aplicar antes e deixar atuar", "Impermeabilizante ou protetor de tecido"] },
+    { id: "produtosNome", t: "Lembra-se dos nomes ou marcas dos produtos?", tipo: "texto" },
+    { id: "material", t: "Que outro material levava consigo?", tipo: "varias", ops: ["Escovas", "Panos de microfibra", "Pulverizador", "Balde", "Extensão elétrica", "Plásticos ou panos para proteger o chão", "Proteções para os sapatos", "Luvas", "Ventilador para ajudar a secar"] },
+    { id: "materialFalta", t: "Há algum material que considere indispensável e que não esteja na lista?", tipo: "longo" }
+  ]},
+  { titulo: "O que fazia em cada trabalho", perguntas: [
+    { id: "tarefas", t: "Assinale os passos que fazia sempre ou quase sempre.", tipo: "varias", colunas: 1, ops: [
+      "Ver a etiqueta do tecido",
+      "Testar o produto numa zona escondida",
+      "Tirar fotografias antes de começar",
+      "Proteger o chão e os móveis à volta",
+      "Aspirar a seco primeiro",
+      "Tratar as nódoas uma a uma antes de lavar",
+      "Pulverizar o produto e deixar atuar",
+      "Escovar o tecido",
+      "Lavar com a máquina (injeção e extração)",
+      "Passar só a aspirar no fim, para tirar mais água",
+      "Enxaguar só com água limpa",
+      "Tirar fotografias no fim",
+      "Explicar ao cliente o tempo de secagem e os cuidados",
+      "Lavar a máquina e os depósitos no fim do trabalho"
+    ]},
+    { id: "tarefasOutras", t: "Fazia mais alguma coisa que não esteja na lista? Ou por outra ordem?", tipo: "longo" },
+    { id: "almofadas", t: "Lavava as almofadas soltas dos dois lados?", tipo: "uma", ops: ["Sim, sempre", "Só se o cliente pedisse", "Não"] }
+  ]},
+  { titulo: "Quanto tempo demorava", perguntas: [
+    { id: "tempos", t: "Tempo de limpeza de cada peça, a trabalhar sozinha.", tipo: "tempos", ajuda: "Conte só o tempo de limpar, sem montar nem arrumar.", linhas: ["Sofá de 2 lugares", "Sofá de 3 lugares", "Chaise longue ou sofá de canto", "Cadeirão", "Cadeira de jantar (cada uma)", "Colchão de solteiro", "Colchão de casal", "Tapete de sala", "Interior de um carro"] },
+    { id: "montar", t: "Quanto tempo para montar tudo ao chegar e arrumar no fim?", tipo: "uma", ops: ["Menos de 10 min", "10 a 20 min", "20 a 30 min", "Mais de 30 min"] },
+    { id: "secagem", t: "Que tempo de secagem dizia ao cliente?", tipo: "uma", ops: ["2 a 4 horas", "4 a 8 horas", "8 a 12 horas", "De um dia para o outro"] },
+    { id: "casasDia", t: "Quantas casas conseguia fazer bem feitas num dia?", tipo: "uma", ops: ["1", "2", "3", "4 ou mais"] }
+  ]},
+  { titulo: "Dificuldades e clientes", perguntas: [
+    { id: "recusa", t: "Há tecidos ou peças que não aceitava limpar?", tipo: "varias", ops: ["Veludo", "Linho", "Seda", "Viscose", "Pele", "Camurça", "Peças muito antigas ou já estragadas", "Aceitava tudo"] },
+    { id: "nodoas", t: "Que nódoas davam mais trabalho ou não saíam?", tipo: "longo", ajuda: "Por exemplo: urina, vinho, gordura, tinta de caneta, café." },
+    { id: "dano", t: "Alguma vez uma peça ficou estragada ou com marcas?", tipo: "uma", ops: ["Nunca", "Uma ou duas vezes", "Algumas vezes"] },
+    { id: "danoQue", t: "Se sim, o que aconteceu e como se resolveu?", tipo: "longo" },
+    { id: "queixas", t: "De que é que os clientes mais se queixavam?", tipo: "varias", ops: ["Demorava a secar", "A nódoa não saiu toda", "Ficou cheiro a húmido", "Ficaram marcas de água", "O preço", "Raramente havia queixas"] },
+    { id: "pedidos", t: "O que é que os clientes mais pediam?", tipo: "longo", ajuda: "Peças mais pedidas, alturas do ano com mais trabalho, pedidos fora do normal." },
+    { id: "precos", t: "Lembra-se de quanto se cobrava ao cliente?", tipo: "longo", ajuda: "Por exemplo: sofá de 3 lugares, colchão de casal. Um valor aproximado chega." }
+  ]},
+  { titulo: "Como prefere trabalhar", perguntas: [
+    { id: "atividade", t: "Tem atividade aberta nas Finanças?", tipo: "uma", ops: ["Sim", "Não, mas posso abrir", "Não, e prefiro não abrir", "Não sei"] },
+    { id: "recibo", t: "Aceita passar recibo pelos trabalhos?", tipo: "uma", ops: ["Sim, recibo verde", "Sim, por ato isolado", "Prefiro não passar", "Quero perceber melhor primeiro"] },
+    { id: "pagamento", t: "Como prefere ser paga?", tipo: "uma", colunas: 1, ops: ["Valor por hora", "Valor fixo por cada trabalho (por exemplo, tanto por sofá)", "Percentagem do que o cliente paga", "Não tenho preferência"] },
+    { id: "valorHora", t: "Se fosse à hora, que valor acha justo?", tipo: "texto", ajuda: "Em euros por hora." },
+    { id: "valorSofa", t: "Se fosse por trabalho, quanto acha justo por um sofá de 3 lugares?", tipo: "texto", ajuda: "Em euros." },
+    { id: "percent", t: "Se fosse percentagem, que percentagem acha justa?", tipo: "texto" },
+    { id: "transporte", t: "Consegue levar a máquina no seu carro?", tipo: "uma", ops: ["Sim", "Sim, se me pagarem a deslocação", "Não, alguém teria de a levar"] },
+    { id: "distancia", t: "Até onde aceita deslocar-se?", tipo: "uma", ops: ["Só na cidade de Viseu", "Até 15 km de Viseu", "Até 30 km de Viseu", "Mais longe, se compensar"] },
+    { id: "seguro", t: "Tem seguro de acidentes de trabalho em seu nome?", tipo: "uma", ops: ["Sim", "Não", "Não sei"] },
+    { id: "teste", t: "Aceita fazer primeiro uma limpeza de teste, com o tempo contado?", tipo: "uma", ops: ["Sim", "Sim, se for paga", "Prefiro não"] },
+    { id: "obs", t: "Há mais alguma coisa que eu deva saber?", tipo: "longo", ajuda: "Conselhos, condições, o que correu mal noutros sítios, o que faria de outra maneira." }
+  ]}
+];
+
+const form = document.getElementById("f");
+const CHAVE = "bruma-form-senhora-v1";
+
+function el(tag, attrs, ...filhos) {
+  const e = document.createElement(tag);
+  for (const k in (attrs || {})) {
+    if (k === "class") e.className = attrs[k]; else e.setAttribute(k, attrs[k]);
+  }
+  for (const f of filhos) e.append(f);
+  return e;
+}
+
+SECCOES.forEach((s, i) => {
+  const sec = el("fieldset", { class: "sec" }, el("legend", null, el("span", { class: "num" }, String(i + 1)), s.titulo));
+  s.perguntas.forEach(p => {
+    let q;
+    if (p.tipo === "texto" || p.tipo === "tel" || p.tipo === "longo") {
+      q = el("div", { class: "q" }, el("label", { class: "t", for: p.id }, p.t));
+      if (p.ajuda) q.append(el("p", { class: "ajuda" }, p.ajuda));
+      q.append(p.tipo === "longo"
+        ? el("textarea", { id: p.id, name: p.id })
+        : el("input", { id: p.id, name: p.id, type: p.tipo === "tel" ? "tel" : "text", autocomplete: p.id === "nome" ? "name" : p.tipo === "tel" ? "tel" : "off" }));
+    } else if (p.tipo === "uma" || p.tipo === "varias") {
+      q = el("fieldset", { class: "q" }, el("legend", null, p.t));
+      if (p.ajuda) q.append(el("p", { class: "ajuda" }, p.ajuda));
+      const ops = el("div", { class: "ops" + (p.colunas === 1 ? " uma" : "") });
+      p.ops.forEach(o => ops.append(el("label", { class: "op" },
+        el("input", { type: p.tipo === "uma" ? "radio" : "checkbox", name: p.id, value: o }), o)));
+      q.append(ops);
+    } else if (p.tipo === "tempos") {
+      q = el("fieldset", { class: "q" }, el("legend", null, p.t));
+      if (p.ajuda) q.append(el("p", { class: "ajuda" }, p.ajuda));
+      const t = el("div", { class: "tempos" });
+      p.linhas.forEach((l, n) => {
+        const id = p.id + "_" + n;
+        const sel = el("select", { id, name: id });
+        TEMPOS.forEach(v => sel.append(el("option", { value: v }, v || "Escolher")));
+        t.append(el("div", { class: "lin" }, el("label", { for: id }, l), sel));
+      });
+      q.append(t);
+    }
+    sec.append(q);
+  });
+  form.append(sec);
+});
+
+function valor(p) {
+  if (p.tipo === "uma") { const c = form.querySelector(`input[name="${p.id}"]:checked`); return c ? c.value : ""; }
+  if (p.tipo === "varias") return [...form.querySelectorAll(`input[name="${p.id}"]:checked`)].map(c => c.value).join("; ");
+  if (p.tipo === "tempos") return p.linhas.map((l, n) => { const v = form.elements[p.id + "_" + n].value; return v ? `\n   - ${l}: ${v}` : ""; }).join("");
+  return form.elements[p.id].value.trim();
+}
+
+function resumo() {
+  const linhas = ["RESPOSTAS · LIMPEZA DE ESTOFOS (Bruma)"];
+  SECCOES.forEach((s, i) => {
+    const bloco = [];
+    s.perguntas.forEach(p => { const v = valor(p); if (v) bloco.push(`• ${p.t} ${v}`); });
+    if (bloco.length) linhas.push("", `${i + 1}. ${s.titulo.toUpperCase()}`, ...bloco);
+  });
+  return linhas.join("\n");
+}
+
+function guardar() {
+  try {
+    const d = {};
+    [...form.elements].forEach(e => {
+      if (!e.name) return;
+      if (e.type === "checkbox") (d[e.name] = d[e.name] || []).push(e.checked ? e.value : null);
+      else if (e.type === "radio") { if (e.checked) d[e.name] = e.value; }
+      else d[e.name] = e.value;
+    });
+    localStorage.setItem(CHAVE, JSON.stringify(d));
+  } catch (_) {}
+}
+
+function repor() {
+  try {
+    const d = JSON.parse(localStorage.getItem(CHAVE) || "{}");
+    [...form.elements].forEach(e => {
+      if (!e.name || !(e.name in d)) return;
+      if (e.type === "checkbox") e.checked = d[e.name].includes(e.value);
+      else if (e.type === "radio") e.checked = d[e.name] === e.value;
+      else e.value = d[e.name];
+    });
+  } catch (_) {}
+}
+
+repor();
+form.addEventListener("input", guardar);
+form.addEventListener("change", guardar);
+
+const estado = document.getElementById("estado");
+const caixa = document.getElementById("texto");
+
+function mostrarTexto(t) { caixa.style.display = "block"; caixa.value = t; }
+
+document.getElementById("bWa").addEventListener("click", () => {
+  const t = resumo();
+  mostrarTexto(t);
+  const base = WHATSAPP ? "https://wa.me/" + WHATSAPP : "https://wa.me/";
+  window.open(base + "?text=" + encodeURIComponent(t), "_blank");
+  estado.textContent = "Se o WhatsApp não abrir, use «Copiar as respostas» e cole na conversa.";
+});
+
+document.getElementById("bMail").addEventListener("click", () => {
+  const t = resumo();
+  mostrarTexto(t);
+  const nome = form.elements["nome"].value.trim();
+  window.location.href = "mailto:" + EMAIL
+    + "?subject=" + encodeURIComponent("Respostas limpeza de estofos" + (nome ? " · " + nome : ""))
+    + "&body=" + encodeURIComponent(t);
+  estado.textContent = "Se o e-mail não abrir, use «Copiar as respostas» e envie para " + EMAIL + ".";
+});
+
+document.getElementById("bCopiar").addEventListener("click", async () => {
+  const t = resumo();
+  mostrarTexto(t);
+  try {
+    await navigator.clipboard.writeText(t);
+    estado.textContent = "Respostas copiadas. Agora cole na conversa do WhatsApp.";
+  } catch (_) {
+    caixa.focus(); caixa.select();
+    estado.textContent = "Selecione o texto em baixo, copie e cole no WhatsApp.";
+  }
+});
+
+document.getElementById("bImprimir").addEventListener("click", () => window.print());
+</script>
+</body>
+</html>
