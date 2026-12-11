@@ -280,7 +280,7 @@ function enviar() {
     + 'Para quando: ' + quando + '\n'
     + 'Vou limpar: ' + dados.vai_limpar + '\n'
     + 'Animais em casa: ' + dados.animais + '\n'
-    + 'Caução de 50€: ok\n\nEnviado pelo site';
+    + 'Caução de 50€: ok\n\nEnviado pelo site' + (window.brumaOrigem ? ' (an\u00fancio Google)' : '');
 
   $('linkWhats').href = 'https://wa.me/' + TELEFONE + '?text=' + encodeURIComponent(msg);
   $('frm').style.display = 'none';

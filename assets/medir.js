@@ -28,8 +28,14 @@
 
   // Links de WhatsApp sem mensagem passam a abrir com uma frase de origem,
   // para se saber que o contacto veio do site (11/12/2026).
+  // Quem chega pelo anuncio (link com ?origem=google-ads) fica marcado durante a visita.
+  window.brumaOrigem = '';
+  try {
+    if (/[?&]origem=google-ads/.test(location.search)) sessionStorage.setItem('bruma-origem', 'google-ads');
+    if (sessionStorage.getItem('bruma-origem') === 'google-ads') window.brumaOrigem = 'google-ads';
+  } catch (e) { }
   function origemWhatsApp() {
-    var msg = encodeURIComponent('Ol\u00e1! Venho do site da Bruma.');
+    var msg = encodeURIComponent(window.brumaOrigem ? 'Ol\u00e1! Vi o vosso an\u00fancio no Google.' : 'Ol\u00e1! Venho do site da Bruma.');
     var links = document.querySelectorAll('a[href*="wa.me/"]');
     for (var i = 0; i < links.length; i++) {
       var h = links[i].getAttribute('href');
