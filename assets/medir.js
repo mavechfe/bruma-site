@@ -26,6 +26,19 @@
 
   window.medir = function (evento, dados) { gtag('event', evento, dados || {}); };
 
+  // Links de WhatsApp sem mensagem passam a abrir com uma frase de origem,
+  // para se saber que o contacto veio do site (11/12/2026).
+  function origemWhatsApp() {
+    var msg = encodeURIComponent('Ol\u00e1! Venho do site da Bruma.');
+    var links = document.querySelectorAll('a[href*="wa.me/"]');
+    for (var i = 0; i < links.length; i++) {
+      var h = links[i].getAttribute('href');
+      if (h.indexOf('text=') === -1) links[i].setAttribute('href', h + (h.indexOf('?') === -1 ? '?' : '&') + 'text=' + msg);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', origemWhatsApp);
+  else origemWhatsApp();
+
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
