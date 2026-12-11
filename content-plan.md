@@ -11,8 +11,8 @@ Estados: pendente | rascunho | aprovado | publicado
 | 3 | Como limpar um sofá de tecido em casa, passo a passo (slug como-limpar-sofa-tecido-passo-a-passo) | como limpar sofá de tecido, limpar sofá em casa | limpeza-de-sofas | publicado |
 | 4 | Quanto custa limpar um sofá: profissional vs alugar a máquina (slug quanto-custa-limpar-sofa-profissional-ou-maquina) | quanto custa limpar sofá, limpeza sofá preço | limpeza-de-sofas | publicado |
 | 5 | Xixi de cão ou gato no sofá, tapete ou carro (slug xixi-de-animais) | urina gato sofá, cheiro xixi cão sofá | limpeza-de-sofas | publicado |
-| 9 | Como limpar um tapete ou alcatifa em casa (slug como-limpar-tapete-alcatifa-em-casa) | limpar alcatifa, lavar tapete em casa | limpeza-de-tapetes | rascunho |
-| 18 | Tapete do quarto: quantas vezes limpar por ano | limpar tapete quarto, manutenção tapetes | limpeza-de-tapetes | rascunho |
+| 9 | Como limpar um tapete ou alcatifa em casa (slug como-limpar-tapete-alcatifa-em-casa) | limpar alcatifa, lavar tapete em casa | limpeza-de-tapetes | publicado |
+| 18 | Tapete do quarto: quantas vezes limpar por ano | limpar tapete quarto, manutenção tapetes | limpeza-de-tapetes | publicado |
 | 7 | Como limpar bancos do carro de tecido | limpar bancos carro, lavar estofos automóvel | estofos-automovel | pendente |
 | 17 | Como limpar a cadeira auto do bebé | limpar cadeira auto, lavar ovinho bebé | estofos-automovel | pendente |
 | 22 | Erros comuns a limpar sofás e como evitá-los | erros limpar sofá, estragar sofá limpeza | limpeza-de-sofas | pendente |
