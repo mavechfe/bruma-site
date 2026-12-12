@@ -210,6 +210,17 @@
               <p class="ajuda">Uma pastilha vai sempre incluída no aluguer. Estas são as adicionais, para quem tem muita área a limpar ou nódoas difíceis.</p>
             </div>
 
+            <div class="grupo">
+              <h3><span class="n">6</span>Como nos encontrou?</h3>
+              <label class="chk"><input type="radio" name="comoEncontrou" value="Google"> Google</label>
+              <label class="chk"><input type="radio" name="comoEncontrou" value="OLX"> OLX</label>
+              <label class="chk"><input type="radio" name="comoEncontrou" value="Facebook ou Instagram"> Facebook ou Instagram</label>
+              <label class="chk"><input type="radio" name="comoEncontrou" value="Recomendação de alguém"> Recomendação de alguém</label>
+              <label class="chk"><input type="radio" name="comoEncontrou" value="Vi um anúncio"> Vi um anúncio</label>
+              <label class="chk"><input type="radio" name="comoEncontrou" value="Outro"> Outro</label>
+              <p class="ajuda">Opcional. Ajuda-nos a perceber por onde chegam os nossos clientes.</p>
+            </div>
+
             <div class="conta">
               <h3>A sua conta</h3>
               <div class="l"><span id="lAluguer">Aluguer</span><span id="vAluguer">por escolher</span></div>
@@ -296,6 +307,8 @@ var EXTRAS = [
 function $(id) { return document.getElementById(id); }
 function v(id) { return $(id).value.trim(); }
 function eur(n) { return Number(n).toFixed(2).replace('.', ',') + ' €'; }
+// Resposta a "Como nos encontrou?" (opcional). Vai junto com as nodoas para aparecer no email e na folha sem mexer no script.
+function comoEncontrou() { var o = document.querySelector('input[name="comoEncontrou"]:checked'); return o ? o.value : ''; }
 function escolhida() { return document.querySelector('input[name="modalidade"]:checked'); }
 function extrasEscolhidos() { return EXTRAS.filter(function (e) { return $(e.id).checked; }); }
 
@@ -524,7 +537,8 @@ function enviar() {
     modalidade: escolhida().value,
     vai_limpar: limpar(),
     animais: $('cAnimais').checked ? 'sim' : 'não',
-    manchas: v('manchas'),
+    manchas: v('manchas') + (comoEncontrou() ? (v('manchas') ? ' · ' : '') + 'Encontrou-nos por: ' + comoEncontrou() : ''),
+    origem: comoEncontrou(),
     extras: ex.map(function (e) { return e.nome; }).join(', '),
     valor_aluguer: aluguer,
     valor_deslocacao: desl === null ? '' : desl,
