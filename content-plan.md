@@ -13,7 +13,7 @@ Estados: pendente | rascunho | aprovado | publicado
 | 5 | Xixi de cão ou gato no sofá, tapete ou carro (slug xixi-de-animais) | urina gato sofá, cheiro xixi cão sofá | limpeza-de-sofas | publicado |
 | 9 | Como limpar um tapete ou alcatifa em casa (slug como-limpar-tapete-alcatifa-em-casa) | limpar alcatifa, lavar tapete em casa | limpeza-de-tapetes | publicado |
 | 18 | Tapete do quarto: quantas vezes limpar por ano | limpar tapete quarto, manutenção tapetes | limpeza-de-tapetes | publicado |
-| 7 | Como limpar bancos do carro de tecido | limpar bancos carro, lavar estofos automóvel | estofos-automovel | pendente |
+| 7 | Como limpar bancos do carro de tecido | limpar bancos carro, lavar estofos automóvel | estofos-automovel | rascunho |
 | 17 | Como limpar a cadeira auto do bebé | limpar cadeira auto, lavar ovinho bebé | estofos-automovel | pendente |
 | 22 | Erros comuns a limpar sofás e como evitá-los | erros limpar sofá, estragar sofá limpeza | limpeza-de-sofas | pendente |
 | 13 | Como limpar um cadeirão ou poltrona | limpar cadeirão, lavar poltrona tecido | limpeza-de-sofas | pendente |
