@@ -219,6 +219,7 @@
               <label class="chk"><input type="radio" name="comoEncontrou" value="Recomendação de alguém"> Recomendação de alguém</label>
               <label class="chk"><input type="radio" name="comoEncontrou" value="Vi um anúncio"> Vi um anúncio</label>
               <label class="chk"><input type="radio" name="comoEncontrou" value="Outro"> Outro</label>
+              <label class="campo" id="campoRecomendou" style="display:none"><span>Telemóvel de quem recomendou</span><input type="tel" id="telRecomendou" inputmode="tel" placeholder="9XX XXX XXX"><small class="ajuda">É o código de recomendação: a pessoa que nos recomendou ganha desconto no próximo aluguer.</small></label>
               <p class="ajuda">Opcional. Ajuda-nos a perceber por onde chegam os nossos clientes.</p>
             </div>
 
@@ -309,7 +310,8 @@ function $(id) { return document.getElementById(id); }
 function v(id) { return $(id).value.trim(); }
 function eur(n) { return Number(n).toFixed(2).replace('.', ',') + ' €'; }
 // Resposta a "Como nos encontrou?" (opcional). Vai junto com as nodoas para aparecer no email e na folha sem mexer no script.
-function comoEncontrou() { var o = document.querySelector('input[name="comoEncontrou"]:checked'); return o ? o.value : ''; }
+function comoEncontrou() { var o = document.querySelector('input[name="comoEncontrou"]:checked'); if (!o) return ''; var t = document.getElementById('telRecomendou'); var n = t ? t.value.trim() : ''; return o.value + (o.value.indexOf('Recomenda') === 0 && n ? ' (código ' + n + ')' : ''); }
+document.addEventListener('change', function (e) { if (e.target && e.target.name === 'comoEncontrou') { document.getElementById('campoRecomendou').style.display = e.target.value.indexOf('Recomenda') === 0 ? 'block' : 'none'; } });
 function escolhida() { return document.querySelector('input[name="modalidade"]:checked'); }
 function extrasEscolhidos() { return EXTRAS.filter(function (e) { return $(e.id).checked; }); }
 
