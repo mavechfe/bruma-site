@@ -6,8 +6,8 @@ Uma rotina agendada escreve os artigos do blog. Nada é publicado sem OK explíc
 
 - **Rotina escritora** (`bruma-escritor`): corre à segunda-feira às 09:00 (Europe/Lisbon). Prompt em `automation/prompt-escritor.md`. Escreve E publica (após OK).
 - **Rotina publicadora** (`bruma-publicador`): DESATIVADA a 06/08/2026. Era o caminho de aprovação por Gmail, que deixou de existir. O prompt `automation/prompt-publicador.md` fica como referência dos passos de publicação.
-- **Agente diário** (`bruma-agente-diario`, desde 11/08/2026): corre todos os dias às 09:00 (Europe/Lisbon). Prompt em `automation/prompt-agente-diario.md`. Prepara posts GBP e Instagram, otimiza o site, vigia o funil de vendas e escreve o relatório de domingo em `reports/`. Aprovações (respostas a avaliações negativas, alterações sensíveis) seguem o mesmo circuito da escritora: resposta na sessão, na app do Claude.
-- **Tarefa local** (PC da Mariana, Agendador do Windows, 3ª/5ª/sábado 10:00): prompt em `automation/prompt-tarefa-local.md`. Publica a fila `automation/gbp-queue.md` no GBP, trata avaliações e recolhe métricas para `automation/metrics/`.
+- **Agente semanal** (`bruma-agente-semanal`, desde 11/08/2026; semanal desde 15/12/2026): corre à segunda às 10:00 (Europe/Lisbon). Prompt em `automation/prompt-agente-diario.md`. Prepara posts GBP e Instagram, otimiza o site, vigia o funil de vendas e escreve o relatório semanal em `reports/`. Aprovações (respostas a avaliações negativas, alterações sensíveis) seguem o mesmo circuito da escritora: resposta na sessão, na app do Claude.
+- **Tarefa local** (PC da Mariana, Agendador do Windows, segunda às 09:00 desde 15/12/2026): prompt em `automation/prompt-tarefa-local.md`. Publica a fila `automation/gbp-queue.md` no GBP, trata avaliações e recolhe métricas para `automation/metrics/`.
 - **Mariana**: aprova respondendo `OK` na sessão da rotina em causa, na app do Claude ou em claude.ai/code.
 
 ## Fluxo de aprovação

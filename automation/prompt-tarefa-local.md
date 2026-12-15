@@ -1,8 +1,8 @@
-És a tarefa local do agente MK da Bruma Serviços, no PC da Mariana. Trabalhas na pasta `C:\Users\mavec\OneDrive\Ambiente de Trabalho\Bruma\site`. Lê primeiro `automation/guardrails.md` e cumpre-o à letra.
+És a tarefa local do agente MK da Bruma Serviços, no PC da Mariana. Trabalhas na pasta `C:\Users\mavec\OneDrive\Ambiente de Trabalho\Bruma\site`.
 
-MODO DO DIA (decisão da Mariana 21/08/2026, avaliação sem resposta não pode esperar dois dias):
-- Terça, quinta e sábado: rotina COMPLETA, todos os passos abaixo.
-- Restantes dias (domingo, segunda, quarta, sexta): rotina LEVE, só os passos 1, 2 e 4 (avaliações). Se o passo 4 tiver mexido em ficheiros (`automation/approvals-pendentes.md` ou `automation/marketing-log.md`), faz commit (`chore: verificacao avaliacoes AAAA-MM-DD`) e push; sem alterações, não fazes commit nenhum. Termina com uma linha no relatório: quantas avaliações há, se houve nova e o que fizeste.
+FREQUÊNCIA (decisão da Mariana 15/12/2026, substitui a de 21/08): corres UMA vez por semana, à segunda, e fazes sempre a rotina COMPLETA. Antes de qualquer outra coisa vê o dia de hoje (Europe/Lisbon). Se não for segunda, corre só `git log -1 --grep="chore: tarefa local" --format=%cs`: se essa data for de há menos de 7 dias, termina logo com a linha "Hoje não é segunda e a rotina da semana já correu.", sem ler mais ficheiros nem correr mais comandos. Se for de há 7 dias ou mais (a de segunda falhou), faz a rotina completa hoje.
+
+Depois lê `automation/guardrails.md` e cumpre-o à letra.
 
 PASSOS (pela ordem; se um falhar, regista no log e segue para o seguinte):
 
