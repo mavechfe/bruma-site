@@ -211,3 +211,7 @@ As ceias de Natal e o jantar de fim de ano aproximam-se e o sofá vai receber ma
 ## 2026-12-12-1 | estado: publicado
 
 Na ceia de Natal, toda a atenção vai para a toalha da mesa, mas as cadeiras estofadas ficam esquecidas e levam gordura e migalhas que o aspirador não tira todas. Sacudir bem depois da refeição já ajuda a não deixar fixar a sujidade. Para o que ficar mesmo infiltrado no tecido, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás, também nas cadeiras estofadas. Mais em https://brumaservicos.pt
+
+## 2026-12-15-1 | estado: fila
+
+Já tentou limpar o tapete ou a alcatifa em casa e ficou com receio de estragar as cores? Há um teste simples, feito num canto escondido, que evita essa surpresa antes de aplicar qualquer produto na peça toda. Reunimos o passo a passo completo, dos cuidados antes de começar ao tempo de secagem certo, para não ficar com cheiro a húmido depois. Para a sujidade que já está infiltrada nas fibras mais fundas, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Artigo completo aqui: https://brumaservicos.pt/blog/como-limpar-tapete-alcatifa-em-casa/
