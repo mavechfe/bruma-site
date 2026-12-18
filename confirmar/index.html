@@ -229,7 +229,7 @@
               <div class="l"><span id="lDeslocacao">Entrega e recolha</span><span id="vDeslocacao">por calcular</span></div>
               <div class="l"><span>Extras</span><span id="vExtras">0,00 €</span></div>
               <div class="l total"><span>Total</span><span id="vTotal">por calcular</span></div>
-              <small>A entrega e a recolha estão incluídas até 3 km do centro de Viseu. Fora disso, 1,50 € por quilómetro, ou pode levantar e devolver a máquina no centro de Viseu sem custo. A caução de 50 € é entregue no momento e devolvida por inteiro na recolha. A distância é calculada por mapa, por isso confirmamos sempre o valor consigo antes da entrega.</small>
+              <small>A entrega e a recolha estão incluídas até 3 km da nossa base em Viseu. Fora disso, 1,50 € por quilómetro, ou pode levantar e devolver a máquina no centro de Viseu sem custo. A caução de 50 € é entregue no momento e devolvida por inteiro na recolha. A distância é calculada por mapa, por isso confirmamos sempre o valor consigo antes da entrega.</small>
             </div>
 
 
@@ -270,7 +270,7 @@
     </div>
     <div>
       <div style="color:#fff;font-weight:800">Como trabalhamos</div>
-      <div style="margin-top:6px">Entrega e recolha em sua casa<br>Até 3 km do centro de Viseu sem custo<br>Fora disso, 1,50€ por quilómetro<br>ou levante no centro de Viseu, sem custo</div>
+      <div style="margin-top:6px">Entrega e recolha em sua casa<br>Até 3 km da nossa base em Viseu sem custo<br>Fora disso, 1,50€ por quilómetro<br>ou levante no centro de Viseu, sem custo</div>
     </div>
     <div>
       <div style="color:#fff;font-weight:800">O site</div>
@@ -295,7 +295,8 @@
 
 <script>
 var SHEETS_URL = 'https://script.google.com/macros/s/AKfycbwlkbcDF36RQt7wnEJSmKJxd6ivgS3MCchRJbtvu6BV4EBo09THhy2N4JKRwCKYiNsr/exec';
-var CAMARA = { lat: 40.6575793, lon: -7.9142192 };
+// ponto de partida das contas: a base da Bruma em Viseu, arredondado a ~1 km de proposito (a morada nao fica publica)
+var BASE = { lat: 40.67, lon: -7.89 };
 var KM_GRATIS = 3, PRECO_KM = 1.5;
 var km = null, deslocacao = null;
 
@@ -358,6 +359,15 @@ function geocodifica(procura, soPovoacoes) {
   var url = 'https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=pt'
     + (soPovoacoes ? '&featureType=settlement' : '') + '&q=' + encodeURIComponent(procura);
   return fetch(url).then(function (r) { return r.json(); }).then(function (l) { return l.length ? l[0] : null; });
+}
+
+// so a rua e o numero da porta: andar, elevador e codigo postal escritos na morada estragam a procura no mapa
+// ("Rua do Serrado 58 2ºFrente, 2 andar com elevador, 3500-202" -> "Rua do Serrado 58")
+function limparMorada(m) {
+  var semCp = m.replace(/\b\d{4}\s?-\s?\d{1,3}\b/g, ' ');
+  // o numero da porta e o primeiro numero que nao faz parte do nome da rua ("Rua 5 de Outubro 12", "Av. 25 de Abril")
+  var n = semCp.match(/^.*?\d+[a-zA-Z]?(?!\s+de\b)(?=[\s,]|$)/);
+  return (n ? n[0] : semCp.split(',')[0]).replace(/[,\s]+$/, '').trim();
 }
 
 function kmEntre(a, b) {
@@ -430,13 +440,13 @@ async function verDistancia() {
       // a morada so afina o ponto se cair perto da povoacao
       ponto = sitio;
       if (mor) {
-        var fino = await geocodifica(mor + ', ' + loc + ', Portugal', false);
+        var fino = await geocodifica(limparMorada(mor) + ', ' + loc + ', Portugal', false);
         if (fino && kmEntre({ lat: +fino.lat, lon: +fino.lon }, { lat: +sitio.lat, lon: +sitio.lon }) < 5) ponto = fino;
       }
       // "Viseu" sozinho e o concelho inteiro: sem a rua encontrada, o centro da cidade daria uma distancia falsa
       if (ponto === sitio && /^viseu$/i.test(loc)) throw new Error('so o concelho');
     }
-    var r = await fetch('https://router.project-osrm.org/route/v1/driving/' + CAMARA.lon + ',' + CAMARA.lat + ';' + ponto.lon + ',' + ponto.lat + '?overview=false');
+    var r = await fetch('https://router.project-osrm.org/route/v1/driving/' + BASE.lon + ',' + BASE.lat + ';' + ponto.lon + ',' + ponto.lat + '?overview=false');
     var j = await r.json();
     if (j.code !== 'Ok') throw new Error('sem rota');
     km = Math.ceil(j.routes[0].distance / 1000);
@@ -446,7 +456,7 @@ async function verDistancia() {
       dica.textContent = 'Encontrámos "' + nome + '", a ' + km + ' km. Fica fora da nossa zona habitual, por isso confirmamos consigo antes de avançar.';
     } else {
       dica.className = 'dica ok';
-      dica.textContent = 'Encontrámos ' + nome + ': ' + km + ' km a partir do centro de Viseu. Entrega e recolha ' + (deslocacao === 0 ? 'incluídas.' : 'por ' + eur(deslocacao) + '.');
+      dica.textContent = 'Encontrámos ' + nome + ': ' + km + ' km a partir da nossa base em Viseu. Entrega e recolha ' + (deslocacao === 0 ? 'incluídas.' : 'por ' + eur(deslocacao) + '.');
     }
   } catch (e) {
     km = null; deslocacao = null;
@@ -466,7 +476,7 @@ $('localidade').addEventListener('blur', verDistancia);
 $('morada').addEventListener('blur', function () { if (v('localidade') || codigoPostal()) verDistancia(); });
 $('postal').addEventListener('blur', verDistancia);
 
-var VERSAO_TERMOS = '2026-09-25';
+var VERSAO_TERMOS = '2026-12-18';
 
 // tira o realce amarelo assim que a caixa e marcada
 function verTermos() {
