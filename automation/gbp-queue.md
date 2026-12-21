@@ -215,3 +215,7 @@ Na ceia de Natal, toda a atenção vai para a toalha da mesa, mas as cadeiras es
 ## 2026-12-15-1 | estado: publicado
 
 Já tentou limpar o tapete ou a alcatifa em casa e ficou com receio de estragar as cores? Há um teste simples, feito num canto escondido, que evita essa surpresa antes de aplicar qualquer produto na peça toda. Reunimos o passo a passo completo, dos cuidados antes de começar ao tempo de secagem certo, para não ficar com cheiro a húmido depois. Para a sujidade que já está infiltrada nas fibras mais fundas, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Artigo completo aqui: https://brumaservicos.pt/blog/como-limpar-tapete-alcatifa-em-casa/
+
+## 2026-12-21-1 | estado: fila
+
+A consoada aproxima-se e o azeite do bacalhau ou do peixe assado é capaz de encontrar o sofá a meio do jantar, sobretudo com tanta gente à mesa. A gordura entra nas fibras antes de secar, por isso esfregar logo só a espalha mais. Um pano a absorver o excesso no momento já ajuda a não deixar fixar a nódoa. Para o que ficar mesmo infiltrado no tecido, a limpeza a extração remove o reservatório de pó e sujidade que o aspirador deixa para trás. Boas festas, ficamos por cá se precisar de nós depois da ceia: https://brumaservicos.pt
